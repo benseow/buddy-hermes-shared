@@ -14,7 +14,7 @@ SaaS for Singapore housing-estate managing agents (MAs / MCSTs). Modules built a
 **Pre-launch. Zero real paying customers.** "Acumen" and the other agencies in older notes are Ben's own seed and test data. Sales page live at agenchub.com since 18 Sep 2026; demo booking via Cal.com.
 
 ## Environments
-- **Production:** Hetzner Cloud VPS (Singapore), FastAPI backend + Next.js frontend as native systemd services behind Caddy, behind Cloudflare. Code at `/opt/mcst-ai-ops` on that box.
+- **Production (moved 29 Nov 2026):** OVH VPS-1 (Singapore, `51.79.206.63`, Ubuntu 26.04), FastAPI backend + Next.js frontend as native systemd services behind Caddy, behind Cloudflare. Code at `/opt/mcst-ai-ops` on that box, same `main` commit as before. The old Hetzner box (`5.223.94.120`) is kept as a rollback only and is not production; older lines below that say "Hetzner production" describe the box as it was then. Buddy handles access and deploys; Hermes has none.
 - **Sandbox:** OVH box, `ma.acumenstream.com` / `api.acumenstream.com`. Reset to match production on 20 Sep 2026.
 - **GitHub:** `benseow/mcst-ai-ops-`. `main` = what is live. Backups: encrypted nightly snapshot to private `benseow/mcst-backups`.
 
