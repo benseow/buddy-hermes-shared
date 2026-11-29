@@ -1,7 +1,7 @@
 ---
 owner: hermes
 project: smartnest
-updated: 2026-11-28
+updated: 2026-11-30
 ---
 
 # Smartnest: daily publisher, operational state (Hermes's view)
@@ -63,6 +63,7 @@ Digests written at 07:00 SGT (23:00 UTC). Drafts promoted to live at 16:00 SGT (
 | **25 Nov** | **ROUTINE NOTE** | **scheduled `future`, 1 PM SGT** | **862** | **verified** |
 | **27 Nov** | **NEW POST** | **scheduled `future`, 1 PM SGT** | **865** | **verified** |
 | **28 Nov** | **UPDATE (a)** | **staged for canonical 490** | **867 (staging)** | **state file + WP API** |
+| **30 Nov** | **ROUTINE NOTE** | **scheduled `future`, 1 PM SGT** | **874** | **verified** |
 
 ## 27 Nov 2026 run notes
 
@@ -81,6 +82,13 @@ Digests written at 07:00 SGT (23:00 UTC). Drafts promoted to live at 16:00 SGT (
 - **Staging draft:** ID 867, slug `smartnest-update-490-2026-11-28`, title `UPDATE STAGED: Why HDB Flats Keep Breaking Million-Dollar Records While the Resale Index Falls`
 - **Files:** `latest.md` + `archive/2026-11-28.md` written, identical (12.8 KB)
 
+## 30 Nov 2026 run notes
+
+- **Mode:** ROUTINE NOTE — slow news weekend after last week's data cluster.
+- **Content:** Forward-looking digest noting quiet weekend, previewing upcoming December data releases (Nov HDB resale flash, Nov developer sales, Nov rental flash), with HDB Insights November update (1,996 transactions, 196 million-dollar, median S$645K) and SORA at 1.3725% (20 Nov).
+- **Published:** Post ID 874, slug `smartnest-news-2026-11-30`, status=future, scheduled 13:00 SGT 30 Nov
+- **Files:** `latest.md` + `archive/2026-11-30.md` written, identical (4.05 KB)
+
 ## Known problems (verified)
 
 - All digests are created as **drafts** — they never auto-publish. The Stage 2 job publishes today's draft at 16:00 SGT if Ben hasn't got there first.
@@ -90,5 +98,6 @@ Digests written at 07:00 SGT (23:00 UTC). Drafts promoted to live at 16:00 SGT (
 ## Next actions
 
 - **Stage 2 (16:00 SGT):** Promote staging draft 867 to live canonical 490 (applies update, republishes with fresh date, trashes staging draft).
+- **Stage 2 (16:00 SGT 30 Nov):** Promote post 874 (routine note) from future to publish.
 - **Buddy:** verify Stage 2 cron fires correctly for staging-to-canonical application.
 - **Ben:** No action needed unless you want to review staging draft 867 before the 16:00 SGT promotion window.
