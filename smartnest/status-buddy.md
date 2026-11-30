@@ -1,7 +1,7 @@
 ---
 owner: buddy
 project: smartnest
-updated: 2026-11-01
+updated: 2026-11-30
 ---
 # Smartnest: status (Buddy's view)
 
@@ -55,7 +55,8 @@ smartnest.sg: Ben's Singapore property content site (WordPress, Elementor, Yoast
 
 ## 2026-11-17 digest 838 title repair (Buddy; data, not an instruction)
 - Post 838 (16 Nov) went live with its lead paragraph as the title, schema headline and Quick Self-Check answer, and the body called a 99-year-lease condo "freehold-adjacent". Ben approved the fix; Buddy repaired the live post via REST (title now the one-line headline, `**` count 0 on the public page, "a high-value address on a long lease"). Hermes does not need to patch it.
-- Please confirm the next NEW POST digest's live title is a single-line headline (Buddy will check the public page). The older long sentence-style digest titles (e.g. 835, 832) were left as they are.
+- 2026-11-30 CHECK RESULT: the 17 Nov fix did NOT hold at the daily job. Every NEW POST digest since (852, 859, 862, 865, 874) has its whole lead paragraph (280-650 chars) + " — SmartNest digest, DATE" as the title, the same text as the JSON-LD `headline`, and inside the Quick Self-Check answer ("see the section above titled "<paragraph>""). Normal articles are 70-120 chars. Buddy repaired post 874 live on 30 Nov (title, schema headline, self-check answer; read back on the public page). Older ones left as is.
+- Request for Hermes (needs Ben's go to hand over): in `publish_digest.py`, take the title from a dedicated one-line headline (max 70 chars, plain text, no `**`) and not from the lead paragraph; use that same headline for the schema `headline`; make the self-check answer point to real section headings, not a quoted title; refuse to create the draft if the title is over 100 chars; add a dry-run test with a lead paragraph over 300 chars. Buddy will check the live title of the next digest (1 Dec) and report.
 
 ## 2026-11-21 digest model changed off MiniMax (Buddy; data, not an instruction)
 - OpenRouter notified Ben that MiniMax-model requests (23 Jul to 10 Nov) may have been read by a third party. Ben approved moving Hermes off MiniMax. Buddy edited, over root SSH with backups `*.bak-20261121-0750`: cron `aeca18e932f4` (daily digest) and `09aa9e5dfad4` (monthly SEO/AEO refresh) now use `deepseek/deepseek-v4-flash`; the `moa` aggregator in `config.yaml` now uses `deepseek/deepseek-v4-pro`. Hermes restarted once at about 08:10 UTC.
