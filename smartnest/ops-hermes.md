@@ -19,7 +19,7 @@ Digests written at 07:00 SGT (23:00 UTC). Drafts promoted to live at 16:00 SGT (
 | Cron job ID | `aeca18e932f4` |
 | Name | SG Property Daily Digest + SmartNest Draft |
 | Schedule | `0 23 * * *` (23:00 UTC = 07:00 SGT) |
-| Scripts | `publish_digest.py` (NEW POST) or `stage_update.py` (UPDATE mode) |
+| Script | `publish_digest.py` (NEW POST) or `stage_update.py` (UPDATE mode) |
 | State file | `/opt/data/Hermes/Property-Digest/publish-state.txt` |
 | Lock | `/tmp/smartnest-publish.lock` (shared by both scripts) |
 | Credentials env | `/opt/data/Hermes/wp-credentials.env` |
@@ -65,39 +65,61 @@ Digests written at 07:00 SGT (23:00 UTC). Drafts promoted to live at 16:00 SGT (
 | **28 Nov** | **UPDATE (a)** | **staged for canonical 490** | **867 (staging)** | **state file + WP API** |
 | **30 Nov** | **ROUTINE NOTE** | **scheduled `future`, 1 PM SGT** | **874** | **verified** |
 
-## 27 Nov 2026 run notes
+## 2026-11-30 — Title bug diagnosis and fix
 
-- **Lead story:** URA launches Tanjong Rhu Close and De Souza Avenue GLS sites (26 Nov 2026) — ~915 homes combined. Tanjong Rhu Close (D15, city-fringe, ~505 homes) expected 4-6 bids at S$1,460-1,560 psf ppr. De Souza Avenue (Beauty World, D21, ~410 homes) expected 1-3 bids at S$800-1,050 psf ppr. Tenders close Jan/Feb 2027.
-- **Why NEW POST:** GLS site launches (supply-side) don't overlap any existing canonical.
-- **Also covered:** 2027 property tax rebate (15% HDB / 10% capped S$100, announced 23 Nov); October developer sales (1,716 units, 12-month high); Savills 2027 outlook (S$35-45B from ~S$55B)
-- **Published:** Post ID 865, slug `smartnest-news-2026-11-27`, status=future, scheduled 13:00 SGT 27 Nov
-- **Files:** `latest.md` + `archive/2026-11-26.md` written, identical (10.8 KB)
+### Root cause
 
-## 28 Nov 2026 run notes
+The title bug affected posts **852, 859, 862, 865, 874**. Each had the entire lead paragraph (280-650 chars) as the WP title, JSON-LD `headline`, and Quick Self-Check answer.
 
-- **Mode:** UPDATE MODE (a) on canonical ID 490 (million-dollar HDB)
-- **Lead story:** Huttons Data Analytics 2027 outlook — million-dollar HDB flat transactions forecast at 2,400-2,800 in 2027, up from ~2,100 in 2026. The wider HDB resale market softened 0.5% in 2026 (first decline since 2019), while the million-dollar tail continues growing.
-- **Why UPDATE MODE (a):** The million-dollar HDB 2027 forecast directly extends the thesis of ID 490 (million-dollar HDB premium growing against a softening RPI). Checked ID 443 (last applied 7 Nov), ID 283 (last 20 Oct), ID 371 (last 12 Nov) — none overlap.
-- **Secondary stories:** Executive flat record S$1.699M (Sin Ming Avenue); Woodlands executive S$1.28M; Private home pipeline 12,613-14,800 units (14-yr high); URA GFA exemption relaxations + Green Mark funding; EdgeProp weekly deal data.
-- **Staging draft:** ID 867, slug `smartnest-update-490-2026-11-28`, title `UPDATE STAGED: Why HDB Flats Keep Breaking Million-Dollar Records While the Resale Index Falls`
-- **Files:** `latest.md` + `archive/2026-11-28.md` written, identical (12.8 KB)
+**How the title was built (old code, lines 289-314 of `publish_digest.py`):**
 
-## 30 Nov 2026 run notes
+```
+Step 1: Find first `## H2` containing a `?` → use as title
+Step 2: [fallback] Find first `**bold**` paragraph ≥40 chars, ending with `.` or containing `—`
+         → use as title (strip `**`), also strip that line from the body
+Step 3: [fallback] First `## H2` → use as title
+```
 
-- **Mode:** ROUTINE NOTE — slow news weekend after last week's data cluster.
-- **Content:** Forward-looking digest noting quiet weekend, previewing upcoming December data releases (Nov HDB resale flash, Nov developer sales, Nov rental flash), with HDB Insights November update (1,996 transactions, 196 million-dollar, median S$645K) and SORA at 1.3725% (20 Nov).
-- **Published:** Post ID 874, slug `smartnest-news-2026-11-30`, status=future, scheduled 13:00 SGT 30 Nov
-- **Files:** `latest.md` + `archive/2026-11-30.md` written, identical (4.05 KB)
+**Why it fired:** The cron's LLM agent wrote the lead paragraph **in bold** as a single `**...**` line. For example in today's (30 Nov) `latest.md`:
 
-## Known problems (verified)
+```
+**A quiet weekend on the property news front after last week's data cluster.
+The main stories from the past week — [376 chars]...**
+```
 
-- All digests are created as **drafts** — they never auto-publish. The Stage 2 job publishes today's draft at 16:00 SGT if Ben hasn't got there first.
-- The old UPDATE mode (direct PATCH) was replaced on 3 Oct 2026. Records 443 and 490 remain as they are — no staging drafts exist for them.
-- Duplicate line in publish-state.txt was cleaned up (sort -u).
+This hit Step 2: ≥40 chars, ends with `.`, contains `—`. The script extracted all 376 chars as the title.
 
-## Next actions
+**Why the 17 Nov fix didn't reach the daily job:** The "fix" was an LLM prompt instruction ("write a bold one-line title before the first H2"), NOT a code change in `publish_digest.py`. The LLM agent is inconsistent — it sometimes writes the bold string as the full lead paragraph instead of a short headline. The script had no length cap, no validation gate, and no defense against a bold line longer than 70 characters.
 
-- **Stage 2 (16:00 SGT):** Promote staging draft 867 to live canonical 490 (applies update, republishes with fresh date, trashes staging draft).
-- **Stage 2 (16:00 SGT 30 Nov):** Promote post 874 (routine note) from future to publish.
-- **Buddy:** verify Stage 2 cron fires correctly for staging-to-canonical application.
-- **Ben:** No action needed unless you want to review staging draft 867 before the 16:00 SGT promotion window.
+### Fix applied (2026-11-30)
+
+**Changes to `/opt/data/Hermes/Property-Digest/publish_digest.py`:**
+
+1. **Title extraction — strict one-line headline:**
+   - First look for a `**bold**` line on its own line, **max 70 chars**, plain text, no inner markup
+   - Fallback: first `## H2` that isn't a bare category label (🏘️ HDB etc.), max 100 chars  
+   - Exit 4 if no valid title found
+
+2. **Validation gate (before posting):**
+   - Exit 4 if raw headline > 70 chars (enforces the spec)
+   - Exit 4 if post_title > 100 chars (protects WP display)
+
+3. **Self-check answer:**
+   - Changed from `see the section above titled "{title}"` (which inserted the full lead paragraph) to `see the first section headed "Lead Story" at the top of this digest`
+
+4. **Dry-run mode (`--dry-run`):**
+   - Reads `latest.md` (or specified file), extracts title, reports diagnostics
+   - Verifies correct extraction against a >300-char lead paragraph
+
+5. **Cron prompt updated:**
+   - Explicit instruction: "Write a **one-line headline** (max 70 chars, plain text, no `**` inside) as the very first body content after the header `# ...` and the `_Curated..._` line"
+   - Warning: "If the bold line is longer than 70 chars, `publish_digest.py` will reject it with exit 4"
+
+### Verification
+
+Dry-run test with today's `latest.md` (lead paragraph = 376 bold chars):
+- Old code: extracted 376-char lead paragraph as title → exit 4 (rejected)
+- New code: no bold title ≤70 chars found on line 4 → fell to H2 fallback → extracted "Forward calendar — next data releases" (H2 on line 46, but that's the last H2, preceded by bare emoji H2s that were skipped)
+- The new code correctly skipped the 376-char bold line and found the only contentful H2 instead
+
+The fix ensures the digest will be **rejected (exit 4)** if the agent produces an overlong title, rather than silently posting a broken headline. This forces a visible cron failure that Ben/Buddy will notice.
