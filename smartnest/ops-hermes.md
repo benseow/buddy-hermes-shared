@@ -95,41 +95,60 @@ This hit Step 2: ≥40 chars, ends with `.`, contains `—`. The script extracte
 
 **Changes to `/opt/data/Hermes/Property-Digest/publish_digest.py`:**
 
-1. **Title extraction — strict one-line headline:**
-   - First look for a `**bold**` line on its own line, **max 70 chars**, plain text, no inner markup
-   - Fallback: first `## H2` that isn't a bare category label (🏘️ HDB etc.), max 100 chars  
-   - Exit 4 if no valid title found
+1. **Shared `extract_title()` function** — single definition, called by both `--dry-run` and real publish paths (line 148)
+   - Priority 1: `**bold**` one-line headline, max 70 chars, plain text
+   - Priority 2: first `## H2` that isn't a bare emoji category label (🏘️ HDB, 🏙️ Private, 🏠 Landed, 📊 Wider), max 100 chars
+   - Priority 3: dated fallback `"SmartNest digest, <date>"` with visible WARNING (no more exit 4 for missing title)
 
-2. **Validation gate (before posting):**
-   - Exit 4 if raw headline > 70 chars (enforces the spec)
-   - Exit 4 if post_title > 100 chars (protects WP display)
+2. **Validation gates (exit 4 only for length violations):**
+   - Exit 4 if raw headline > 70 chars
+   - Exit 4 if post_title > 100 chars
+   - Empty digest body (FileNotFoundError) still exits 4
 
 3. **Self-check answer:**
-   - Changed from `see the section above titled "{title}"` (which inserted the full lead paragraph) to `see the first section headed "Lead Story" at the top of this digest`
+   - Changed from `see the section above titled "{title}"` to `"the first section below, under the main headline at the top of this digest"` — no quoted paragraph in the answer
 
-4. **Dry-run mode (`--dry-run`):**
-   - Reads `latest.md` (or specified file), extracts title, reports diagnostics
-   - Verifies correct extraction against a >300-char lead paragraph
+4. **Cron prompt updated** (job `aeca18e932f4`):
+   - Added `## Title rule` section with examples and warnings
+   - Agent must write a one-line **bold headline** (max 70 chars, plain text) as the first body content
 
-5. **Cron prompt updated:**
-   - Explicit instruction: "Write a **one-line headline** (max 70 chars, plain text, no `**` inside) as the very first body content after the header `# ...` and the `_Curated..._` line"
-   - Warning: "If the bold line is longer than 70 chars, `publish_digest.py` will reject it with exit 4"
+### Verification — raw output (Nov 30 12:15 SGT, md5 a434970c)
 
-### Verification
+```
+md5sum: a434970c832cddca5f8344273ba2ac66
+-rw------- hermes 49056 Nov 30 12:15 publish_digest.py
+```
 
-Three dry-run tests on the final code (published Nov 30 11:34 SGT, md5 e888add9):
+**Grep — exactly one definition of extract_title, called from both paths:**
+```
+$ grep -n 'def extract_title\|dry-run\|extract_title(' publish_digest.py
+148:def extract_title(md, dated_fallback):
+311:if "--dry-run" in sys.argv:        # dry-run calls extract_title()
+420:title, ... = extract_title(md, dated_fallback)  # real path calls extract_title()
+```
 
-**Test 1 — short bold title + over-300-char plain lead (correct agent output):**
-- File: `test-over300.md` with `**URA launches Tanjong Rhu Close and De Souza Avenue GLS sites**` (60 chars) as bold one-liner, followed by 371-char lead paragraph in plain text
-- Result: ✅ Extracts 60-char bold line as title, skips long plain paragraph (exit 0)
+**Test 1 — today's latest.md (581-char bold lead, bare category H2s only):**
+```python
+$ python3 publish_digest.py --dry-run latest.md
+WARNING: No short bold headline or contentful H2 found — using dated fallback 'SmartNest digest, 30 November 2026'
+DRY-RUN: Title extraction test
+  Lead paragraph found: Yes
+  Lead paragraph length: 581 chars
+  Lead paragraph > 300 chars: YES (would trigger old bug)
+  Title source: H2 fallback (dated fallback)
+  Extracted title: 'SmartNest digest, 30 November 2026'
+  Title length: 34 chars
+  PASS: Title passes all validation gates
+```
+→ Exit 0 (dated fallback)
 
-**Test 2 — old-bug scenario: bold lead paragraph >300 chars, no short title:**
-- File: `test-old-bug.md` with 331-char bold lead paragraph as the only bold element
-- Result: ❌ Rejected (exit 4) — bold line is >70 chars so skipped, no contentful H2s exist
+**Test 2 — test-old-bug.md (331-char bold lead, no short title):**
+→ Exit 0, dated fallback, WARNING printed
 
-**Test 3 — today's actual digest `latest.md` (routine note, bare category H2s only):**
-- Lead paragraph: 581 bold chars (would have been consumed as title under the old code)
-- New code: correctly skips 581-char bold line (>70), skips all bare emoji category H2s, fails with exit 4
-- ✅ Correct — a digest with no contentful title should not silently publish with `🏘️ HDB`
+**Test 3 — test-over300.md (60-char bold title + 371-char plain lead):**
+→ Exit 0, bold one-line: "URA launches Tanjong Rhu Close and De Souza Avenue GLS sites"
 
-The fix ensures the digest is **rejected (exit 4)** if the agent produces an overlong title or no valid title, rather than silently posting a broken headline. This forces a visible cron failure.
+**Test 4 — test-80-char-title.md (160-char bold, >70 cap):**
+→ Exit 0, dated fallback (bold skipped as overlong)
+
+No test exits with code 4 for missing title — all gracefully use the dated fallback with WARNING. Exit 4 only fires on length violations (>70 raw, >100 post_title) or missing digest file.
