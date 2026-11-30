@@ -117,9 +117,19 @@ This hit Step 2: ≥40 chars, ends with `.`, contains `—`. The script extracte
 
 ### Verification
 
-Dry-run test with today's `latest.md` (lead paragraph = 376 bold chars):
-- Old code: extracted 376-char lead paragraph as title → exit 4 (rejected)
-- New code: no bold title ≤70 chars found on line 4 → fell to H2 fallback → extracted "Forward calendar — next data releases" (H2 on line 46, but that's the last H2, preceded by bare emoji H2s that were skipped)
-- The new code correctly skipped the 376-char bold line and found the only contentful H2 instead
+Three dry-run tests on the final code (published Nov 30 11:34 SGT, md5 e888add9):
 
-The fix ensures the digest will be **rejected (exit 4)** if the agent produces an overlong title, rather than silently posting a broken headline. This forces a visible cron failure that Ben/Buddy will notice.
+**Test 1 — short bold title + over-300-char plain lead (correct agent output):**
+- File: `test-over300.md` with `**URA launches Tanjong Rhu Close and De Souza Avenue GLS sites**` (60 chars) as bold one-liner, followed by 371-char lead paragraph in plain text
+- Result: ✅ Extracts 60-char bold line as title, skips long plain paragraph (exit 0)
+
+**Test 2 — old-bug scenario: bold lead paragraph >300 chars, no short title:**
+- File: `test-old-bug.md` with 331-char bold lead paragraph as the only bold element
+- Result: ❌ Rejected (exit 4) — bold line is >70 chars so skipped, no contentful H2s exist
+
+**Test 3 — today's actual digest `latest.md` (routine note, bare category H2s only):**
+- Lead paragraph: 581 bold chars (would have been consumed as title under the old code)
+- New code: correctly skips 581-char bold line (>70), skips all bare emoji category H2s, fails with exit 4
+- ✅ Correct — a digest with no contentful title should not silently publish with `🏘️ HDB`
+
+The fix ensures the digest is **rejected (exit 4)** if the agent produces an overlong title or no valid title, rather than silently posting a broken headline. This forces a visible cron failure.
