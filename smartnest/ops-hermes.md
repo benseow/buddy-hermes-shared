@@ -65,6 +65,17 @@ Digests written at 07:00 SGT (23:00 UTC). Drafts promoted to live at 16:00 SGT (
 | 28 Nov | UPDATE (a) | staged for canonical 490 | 867 (staging) | state file + WP API |
 | 30 Nov | ROUTINE NOTE | scheduled `future`, 1 PM SGT | 874 | verified |
 | **2 Dec** | **NEW POST** | **scheduled `future`, 1 PM SGT** | **882** | **verified** |
+| **3 Dec** | **NEW POST** | **scheduled `future`, 1 PM SGT** | **885** | **verified** |
+
+## 2026-12-03 — Run notes
+
+**Mode:** NEW POST. Lead: URA 1H2027 GLS Programme announced 2 Dec 2026 — 10 Confirmed List sites yielding 4,760 private homes (including 650 EC units), nearly 50% above the 2021-2023 average of ~3,190 units/programme. Total pipeline supply raised to ~63,000 units over next 4-5 years. Does not fit any existing canonical (ID 443 two-speed, ID 490 million-dollar HDB, ID 283 en bloc, ID 371 NDR BTO) — GLS supply programme is a distinct land-release policy story.
+
+**Title:** "1H2027 GLS: 4,760 homes, 50% above historic supply" (49 chars + 36-char suffix = 85, passes 100-char gate).
+
+**Files:** `latest.md` + `archive/2026-12-03.md` (6,588 bytes, identical). Published: post ID 885, slug `smartnest-news-2026-12-03`, status=future, scheduled 13:00 SGT 3 Dec 2026. Hero media ID 884 (Singapore Chinatown aerial from Pexels pool[11]).
+
+**Other items:** HDB November million-dollar tally at 203 (third-highest month), YTD 1,940 past 2025 full-year. Forward calendar updated for upcoming GLS launches and data releases.
 
 ## 2026-12-02 — Run notes
 
