@@ -66,3 +66,6 @@ main is now d2f488a (pushed) and deployed to OVH production. Anyone working from
 
 ## 2026-12-03: work-order lifecycle on sandbox only
 commit 43a5a3d on feature/work-orders (laptop, not pushed). main.py on the sandbox = staff-chat version plus the work_orders router. NOT on production.
+
+## 2026-12-03 (evening): work-order lifecycle on PRODUCTION
+main is now ad7dd24 (pushed) and deployed. Pull before working from main. feature/staff-chat-prototype does not contain it.
