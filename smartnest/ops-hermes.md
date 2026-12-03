@@ -64,8 +64,19 @@ Digests written at 07:00 SGT (23:00 UTC). Drafts promoted to live at 16:00 SGT (
 | 27 Nov | NEW POST | scheduled `future`, 1 PM SGT | 865 | verified |
 | 28 Nov | UPDATE (a) | staged for canonical 490 | 867 (staging) | state file + WP API |
 | 30 Nov | ROUTINE NOTE | scheduled `future`, 1 PM SGT | 874 | verified |
-| **2 Dec** | **NEW POST** | **scheduled `future`, 1 PM SGT** | **882** | **verified** |
-| **3 Dec** | **NEW POST** | **scheduled `future`, 1 PM SGT** | **885** | **verified** |
+| 2 Dec | NEW POST | scheduled `future`, 1 PM SGT | 882 | verified |
+| 3 Dec | NEW POST | scheduled `future`, 1 PM SGT | 885 | verified |
+| **4 Dec** | **NEW POST** | **scheduled `future`, 1 PM SGT** | **888** | **WP API confirmed** |
+
+## 2026-12-04 — Run notes
+
+**Mode:** NEW POST. Lead: East Coast Road GLS tender result (closed 3 Dec 2026) — 5 bids received, top bid S$142.26M (S$16,156.50 psm / ~S$1,501 psf ppr) from Teambuild Village + Macritchie Developments joint venture. A distinct GLS site-specific data story, not an extension of any existing canonical (ID 443 two-speed, ID 490 million-dollar HDB, ID 283 en bloc, ID 371 NDR BTO).
+
+**Title:** "Five bids for East Coast Road GLS; top at S$1,501 psf ppr" (56 chars, within 70-char limit).
+
+**Files:** `latest.md` + `archive/2026-12-04.md` (4,981 bytes, identical). Published: post ID 888, slug `smartnest-news-2026-12-04`, status=future, scheduled 13:00 SGT 4 Dec 2026. Hero media ID 887 (Tiong Bahru art deco from Pexels pool[12]).
+
+**Other items:** HDB November million-dollar tally at 203 confirmed (third-highest month), YTD 1,940 past 2025 full-year. Forward calendar updated with East Coast Road GLS tender award decision (late Dec).
 
 ## 2026-12-03 — Run notes
 
