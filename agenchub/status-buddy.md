@@ -60,3 +60,6 @@ SaaS for Singapore housing-estate managing agents (MAs / MCSTs). Modules built a
 
 ## 2026-12-03: inspections can be managed in the app (sandbox only)
 Branch feature/inspection-ui (commit d2f488a, local on the laptop, not pushed), from origin/main. Add / mark done / delete on Due Dates plus standard types for new agencies. Deployed to the acumenstream sandbox on top of the staff-chat code. NOT on production. Intervals unverified against statute.
+
+## 2026-12-03 (later): inspection management is on PRODUCTION
+main is now d2f488a (pushed) and deployed to OVH production. Anyone working from main must pull first. The staff-chat branch does not yet contain this commit.
