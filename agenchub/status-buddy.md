@@ -69,3 +69,6 @@ commit 43a5a3d on feature/work-orders (laptop, not pushed). main.py on the sandb
 
 ## 2026-12-03 (evening): work-order lifecycle on PRODUCTION
 main is now ad7dd24 (pushed) and deployed. Pull before working from main. feature/staff-chat-prototype does not contain it.
+
+## 2026-12-04: stage 1 gap fixes on sandbox only
+Branch feature/stage1-reliability (laptop, not pushed), deployed to the sandbox over the staff-chat files. Production is still ad7dd24.
