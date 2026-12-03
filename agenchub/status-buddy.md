@@ -63,3 +63,6 @@ Branch feature/inspection-ui (commit d2f488a, local on the laptop, not pushed), 
 
 ## 2026-12-03 (later): inspection management is on PRODUCTION
 main is now d2f488a (pushed) and deployed to OVH production. Anyone working from main must pull first. The staff-chat branch does not yet contain this commit.
+
+## 2026-12-03: work-order lifecycle on sandbox only
+commit 43a5a3d on feature/work-orders (laptop, not pushed). main.py on the sandbox = staff-chat version plus the work_orders router. NOT on production.
