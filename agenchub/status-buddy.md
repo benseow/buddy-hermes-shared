@@ -72,3 +72,6 @@ main is now ad7dd24 (pushed) and deployed. Pull before working from main. featur
 
 ## 2026-12-04: stage 1 gap fixes on sandbox only
 Branch feature/stage1-reliability (ea17667, pushed to GitHub 4 Dec), deployed to the sandbox over the staff-chat files. Production is still ad7dd24.
+
+## 2026-12-04: stage 1 Linux test run (Buddy)
+ea17667 on the sandbox box: 341 passed, 0 failed. Not on production.
