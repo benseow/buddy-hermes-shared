@@ -82,3 +82,6 @@ main is ea17667 (pushed) and deployed. Pull before working from main. feature/st
 ## 2026-12-04: vendor export on sandbox only
 feature/vendor-export b4c43d1 (laptop, not pushed); adds openpyxl. Not on production.
 Update: sandbox now at 062edfb (condo picker on vendor export).
+
+## 2026-12-04 (evening): vendor export on PRODUCTION
+main is 2864442 (pushed, deployed; adds openpyxl and condo-manager vendor-list scoping). Pull before working from main.
