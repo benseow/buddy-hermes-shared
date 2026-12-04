@@ -78,3 +78,6 @@ ea17667 on the sandbox box: 341 passed, 0 failed. Not on production.
 
 ## 2026-12-04 (later): stage 1 is on PRODUCTION
 main is ea17667 (pushed) and deployed. Pull before working from main. feature/staff-chat-prototype does not contain it.
+
+## 2026-12-04: vendor export on sandbox only
+feature/vendor-export b4c43d1 (laptop, not pushed); adds openpyxl. Not on production.
