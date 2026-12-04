@@ -85,3 +85,6 @@ Update: sandbox now at 062edfb (condo picker on vendor export).
 
 ## 2026-12-04 (evening): vendor export on PRODUCTION
 main is 2864442 (pushed, deployed; adds openpyxl and condo-manager vendor-list scoping). Pull before working from main.
+
+## 2026-12-04: lockout and user-admin fixes on sandbox only
+feature/self-assign-guard 348b7eb (laptop, not pushed). Not on production.
