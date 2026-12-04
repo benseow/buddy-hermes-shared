@@ -66,7 +66,18 @@ Digests written at 07:00 SGT (23:00 UTC). Drafts promoted to live at 16:00 SGT (
 | 30 Nov | ROUTINE NOTE | scheduled `future`, 1 PM SGT | 874 | verified |
 | 2 Dec | NEW POST | scheduled `future`, 1 PM SGT | 882 | verified |
 | 3 Dec | NEW POST | scheduled `future`, 1 PM SGT | 885 | verified |
-| **4 Dec** | **NEW POST** | **scheduled `future`, 1 PM SGT** | **888** | **WP API confirmed** |
+|| 4 Dec | NEW POST | scheduled `future`, 1 PM SGT | 888 | WP API confirmed |
+|| **5 Dec** | **NEW POST** | **scheduled `future`, 1 PM SGT** | **891** | **script confirmed** |
+
+## 2026-12-05 — Run notes
+
+**Mode:** NEW POST. Lead: East Coast Road GLS tender result (closed 3 Dec 2026) — 5 bids received, top bid S$142.26M (~S$1,501 psf ppr) from Teambuild Village + Macritchie Developments (Oxley's Ching family). Distinct GLS site-specific tender data story, not an extension of any existing canonical (ID 443 two-speed, ID 490 million-dollar HDB, ID 283 en bloc, ID 371 NDR BTO).
+
+**Title:** "East Coast Road GLS draws 5 bids; HDB volume falls 4th month" (59 chars, within 70-char limit).
+
+**Files:** `latest.md` + `archive/2026-12-05.md` (5,237 bytes, identical). Published: post ID 891, slug `smartnest-news-2026-12-05`, status=future, scheduled 13:00 SGT 5 Dec 2026.
+
+**Other items:** HDB November 2026 flash data (2,063 transactions, -5.3% m-o-m, 4th consecutive monthly decline; 201 million-dollar flats, down from Oct peak of 238; prices +0.6% m-o-m). HDB jumbo flat rules (effective 1 Dec, 114 sqm+ needs 5 related occupiers). 1H2027 GLS programme as supplementary item.
 
 ## 2026-12-04 — Run notes
 
