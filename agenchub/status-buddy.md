@@ -88,3 +88,6 @@ main is 2864442 (pushed, deployed; adds openpyxl and condo-manager vendor-list s
 
 ## 2026-12-04: lockout and user-admin fixes on sandbox only
 feature/self-assign-guard 348b7eb (laptop, not pushed). Not on production.
+
+## 2026-12-04 (night): lockout and user-admin fixes on PRODUCTION
+main is 0dc9556 (pushed, deployed). Only agency managers can create, delete or reset users. Pull before working from main.
