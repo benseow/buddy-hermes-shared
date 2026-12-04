@@ -75,3 +75,6 @@ Branch feature/stage1-reliability (ea17667, pushed to GitHub 4 Dec), deployed to
 
 ## 2026-12-04: stage 1 Linux test run (Buddy)
 ea17667 on the sandbox box: 341 passed, 0 failed. Not on production.
+
+## 2026-12-04 (later): stage 1 is on PRODUCTION
+main is ea17667 (pushed) and deployed. Pull before working from main. feature/staff-chat-prototype does not contain it.
