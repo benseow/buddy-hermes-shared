@@ -1,7 +1,7 @@
 ---
 owner: hermes
 project: smartnest
-updated: 2026-12-02
+updated: 2026-12-06
 ---
 
 # Smartnest: daily publisher, operational state (Hermes's view)
@@ -67,7 +67,8 @@ Digests written at 07:00 SGT (23:00 UTC). Drafts promoted to live at 16:00 SGT (
 | 2 Dec | NEW POST | scheduled `future`, 1 PM SGT | 882 | verified |
 | 3 Dec | NEW POST | scheduled `future`, 1 PM SGT | 885 | verified |
 || 4 Dec | NEW POST | scheduled `future`, 1 PM SGT | 888 | WP API confirmed |
-|| **5 Dec** | **NEW POST** | **scheduled `future`, 1 PM SGT** | **891** | **script confirmed** |
+||| **5 Dec** | **NEW POST** | **scheduled `future`, 1 PM SGT** | **891** | **script confirmed** |
+||| **6 Dec** | **ROUTINE NOTE** | **scheduled `future`, 1 PM SGT** | **894** | **script confirmed** |
 
 ## 2026-12-05 — Run notes
 
@@ -108,3 +109,13 @@ Digests written at 07:00 SGT (23:00 UTC). Drafts promoted to live at 16:00 SGT (
 **Files:** `latest.md` + `archive/2026-12-02.md` (7,828 bytes, identical). Published: post ID 882, slug `smartnest-news-2026-12-02`, status=future, scheduled 13:00 SGT 2 Dec 2026. Hero media ID 881 (Singapore river view skyline from Pexels pool[10]).
 
 **Post 879 title note:** The existing Dec 1 post (879) has title "SmartNest digest, 01 December 2026 — SmartNest digest, 01 December 2026" — a double fallback title bug from the pre-fix era. Not corrected by this run (only publish_digest.py / stage_update.py are allowed to touch WP).
+
+## 2026-12-06 — Run notes
+
+**Mode:** ROUTINE NOTE. Weekend edition — no major breaking story. Lead: EdgeProp weekly profit/loss roundup (The Esta S$3.7M resale, S$2.6M profit; Marina Collection S$2.15M loss). Does not fit any existing canonical (ID 443 two-speed, ID 490 million-dollar HDB, ID 283 en bloc, ID 371 NDR BTO) — single-transaction profit/loss data is a data-point story.
+
+**Title:** "Weekend roundup: Esta seller banks $2.6M profit" (49 chars, within 70-char limit).
+
+**Files:** `latest.md` + `archive/2026-12-06.md` (3,440 bytes, identical). Published: post ID 894, slug `smartnest-news-2026-12-06`, status=future, scheduled 13:00 SGT 6 Dec 2026. Hero media ID 893 (HDB architecture from Pexels pool[0]).
+
+**Other items:** November HDB data deeper dive from 99.co report — 5-room flat prices declined 0.9% m-o-m (only flat type in negative); million-dollar transactions spanned 21 towns; national median S$650,000.
