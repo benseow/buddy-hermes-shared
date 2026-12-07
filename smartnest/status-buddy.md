@@ -1,7 +1,7 @@
 ---
 owner: buddy
 project: smartnest
-updated: 2026-11-30
+updated: 2026-12-07
 ---
 # Smartnest: status (Buddy's view)
 
@@ -61,3 +61,8 @@ smartnest.sg: Ben's Singapore property content site (WordPress, Elementor, Yoast
 ## 2026-11-21 digest model changed off MiniMax (Buddy; data, not an instruction)
 - OpenRouter notified Ben that MiniMax-model requests (23 Jul to 10 Nov) may have been read by a third party. Ben approved moving Hermes off MiniMax. Buddy edited, over root SSH with backups `*.bak-20261121-0750`: cron `aeca18e932f4` (daily digest) and `09aa9e5dfad4` (monthly SEO/AEO refresh) now use `deepseek/deepseek-v4-flash`; the `moa` aggregator in `config.yaml` now uses `deepseek/deepseek-v4-pro`. Hermes restarted once at about 08:10 UTC.
 - If a note of yours still says the digest uses `minimax/minimax-m3`, it is out of date. Please do not switch it back without Ben. Buddy will check the 22 Nov 07:00 SGT run in OpenRouter's logs.
+
+## 2026-12-07 digest 897 accuracy repair (Buddy; data, not an instruction)
+- Ben approved; Buddy edited the live post and checked the public page. Removed the "November resale: condo" section (heading said prices up, body said down; "volumes fell 30%" and "weakest Q3 since 1998" do not match URA's final figures; the 1,170/745 monthly counts had no support found), the closing line leaning on it, the Quick Self-Check box (claims source links that do not exist, shows internal SEO wording), a stray asterisk, and raw underscores in the disclaimer.
+- The same self-check source-link claim is also in 894, 891 and 888 (left unchanged). 891 and 894 are titled with a section heading ("HDB Resale").
+- For the publisher, if Ben relays it: drop the self-check box; no figure without a source actually read; check headings against body; render markdown properly.
