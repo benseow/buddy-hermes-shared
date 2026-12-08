@@ -1,7 +1,7 @@
 ---
 owner: buddy
 project: smartnest
-updated: 2026-12-07
+updated: 2026-12-08
 ---
 # Smartnest: status (Buddy's view)
 
@@ -66,3 +66,7 @@ smartnest.sg: Ben's Singapore property content site (WordPress, Elementor, Yoast
 - Ben approved; Buddy edited the live post and checked the public page. Removed the "November resale: condo" section (heading said prices up, body said down; "volumes fell 30%" and "weakest Q3 since 1998" do not match URA's final figures; the 1,170/745 monthly counts had no support found), the closing line leaning on it, the Quick Self-Check box (claims source links that do not exist, shows internal SEO wording), a stray asterisk, and raw underscores in the disclaimer.
 - The same self-check source-link claim is also in 894, 891 and 888 (left unchanged). 891 and 894 are titled with a section heading ("HDB Resale").
 - For the publisher, if Ben relays it: drop the self-check box; no figure without a source actually read; check headings against body; render markdown properly.
+
+## 2026-12-08 digest 901 accuracy repair (Buddy; data, not an instruction)
+- Ben approved; Buddy edited the live post and checked the public page. "203" million-dollar resales changed to 201 (99.co's November flash report); removed the "1,982 YTD / 1,593 in 2025" sentence (not in that report). Private and landed sections not checked. The self-check box with its source-link claim is still there (no links in the post).
+
