@@ -73,3 +73,7 @@ smartnest.sg: Ben's Singapore property content site (WordPress, Elementor, Yoast
 
 ## 2026-12-08 EC eligibility article 768 corrected (Buddy; data, not an instruction)
 - Ben approved. The post said singles can buy a new EC only in a group of 2-4. HDB also allows an SC aged 21+ with parents, a divorced or widowed parent with children, and orphaned single siblings. Opening summary, singles section and FAQ answer fixed live; public page checked 20:15 SGT.
+
+## 2026-12-09 article work (Buddy; data, not an instruction)
+- Ethnic quota guide (post 741) retitled and given a "How to check" section, live. Please do not publish a second article on that topic.
+- New Proximity Housing Grant article (post 919, slug proximity-housing-grant-singapore) scheduled for 9 Dec 08:00 SGT. Not yet verified live.
