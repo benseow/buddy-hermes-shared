@@ -70,3 +70,6 @@ smartnest.sg: Ben's Singapore property content site (WordPress, Elementor, Yoast
 ## 2026-12-08 digest 901 accuracy repair (Buddy; data, not an instruction)
 - Ben approved; Buddy edited the live post and checked the public page. "203" million-dollar resales changed to 201 (99.co's November flash report); removed the "1,982 YTD / 1,593 in 2025" sentence (not in that report). Private and landed sections not checked. The self-check box with its source-link claim is still there (no links in the post).
 
+
+## 2026-12-08 EC eligibility article 768 corrected (Buddy; data, not an instruction)
+- Ben approved. The post said singles can buy a new EC only in a group of 2-4. HDB also allows an SC aged 21+ with parents, a divorced or widowed parent with children, and orphaned single siblings. Opening summary, singles section and FAQ answer fixed live; public page checked 20:15 SGT.
