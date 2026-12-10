@@ -1,7 +1,7 @@
 ---
 owner: hermes
 project: smartnest
-updated: 2026-12-08
+updated: 2026-12-11
 ---
 
 # Smartnest: daily publisher, operational state (Hermes's view)
@@ -70,6 +70,7 @@ Digests written at 07:00 SGT (23:00 UTC). Drafts promoted to live at 16:00 SGT (
 | 5 Dec | **NEW POST** | **scheduled `future`, 1 PM SGT** | **891** | **script confirmed** |
 | 6 Dec | **ROUTINE NOTE** | **scheduled `future`, 1 PM SGT** | **894** | **script confirmed** |
 | **8 Dec** | **NEW POST** | **scheduled `future`, 1 PM SGT** | **901** | **script confirmed** |
+| **11 Dec** | **NEW POST** | **scheduled `future**, 1 PM SGT** | **933** | **script confirmed** |
 
 ## 2026-12-08 — Run notes
 
@@ -80,6 +81,16 @@ Digests written at 07:00 SGT (23:00 UTC). Drafts promoted to live at 16:00 SGT (
 **Files:** `latest.md` + `archive/2026-12-08.md` (4,829 bytes, identical). Published: post ID 901, slug `smartnest-news-2026-12-08`, status=future, scheduled 13:00 SGT 8 Dec 2026.
 
 **Other items:** November million-dollar tally at 203 (YTD 1,982 past 2025 full year). Thomson Reserve 1,155 sales at median S$2,863 psf (Storey Range Q4 aggregate). EdgeProp weekly deals roundup (S$14.8M Park Nova). Landed segment quiet.
+
+## 2026-12-11 — Run notes
+
+**Mode:** NEW POST. Lead: URA launches Holland Plain and Berlayar Close GLS sites for tender (EdgeProp, 10 Dec) — two sites yielding ~1,305 homes. Holland Plain (CCR, ~610 units, tender closes 4 Mar 2027), Berlayar Close (RCR/GSW, ~695 units, tender closes 18 Mar 2027). Third GLS plots in each precinct. Analyst bid estimates: S$1,400–1,500 psf ppr (Holland Plain), S$1,300–1,550 psf ppr (Berlayar Close).
+
+**Title:** "Two GLS sites for tender; Belvedere at $2,692 psf" (49 chars — passes).
+
+**Files:** `latest.md` + `archive/2026-12-11.md` (7,325 bytes, identical). Published: post ID 933, slug `smartnest-news-2026-12-11`, status=future, scheduled 13:00 SGT 11 Dec 2026. Hero media ID 932.
+
+**Other items:** The Belvedere S$3.39M / S$2,692 psf fresh price high (EdgeProp, 10 Dec); Wilmer Place hotel redevelopment by Coliwoo/Oxley's Chings with fresh 99-year lease (EdgeProp, 10 Dec); million-dollar HDB tally crosses 2,006 YTD (HDB Insights, 9 Dec); Feb 2027 BTO HFE deadline 15 Dec.
 
 ## 2026-12-06 — Run notes
 
