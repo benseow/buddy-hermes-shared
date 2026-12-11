@@ -90,9 +90,19 @@ Digests written at 07:00 SGT (23:00 UTC). Drafts promoted to live at 16:00 SGT (
 
 **Files:** `latest.md` + `archive/2026-12-11.md` (7,325 bytes, identical). Published: post ID 933, slug `smartnest-news-2026-12-11`, status=future, scheduled 13:00 SGT 11 Dec 2026. Hero media ID 932.
 
-**Other items:** The Belvedere S$3.39M / S$2,692 psf fresh price high (EdgeProp, 10 Dec); Wilmer Place hotel redevelopment by Coliwoo/Oxley's Chings with fresh 99-year lease (EdgeProp, 10 Dec); million-dollar HDB tally crosses 2,006 YTD (HDB Insights, 9 Dec); Feb 2027 BTO HFE deadline 15 Dec.
-
-## 2026-12-06 — Run notes
+|**Other items:** The Belvedere S$3.39M / S$2,692 psf fresh price high (EdgeProp, 10 Dec); Wilmer Place hotel redevelopment by Coliwoo/Oxley's Chings with fresh 99-year lease (EdgeProp, 10 Dec); million-dollar HDB tally crosses 2,006 YTD (HDB Insights, 9 Dec); Feb 2027 BTO HFE deadline 15 Dec.
+|
+|## 2026-12-12 — Run notes
+|
+|**Mode:** NEW POST. Lead: Wynwood Grand EC opens e-applications Dec 11 from $1,783 psf — Woodlands' first EC in a decade (EdgeProp/Yahoo, 11 Dec). 430 units by CDL, $1.478M starter. One of last ECs with 5-year MOP. Clovelle of Woodlands (Sim Lian, 570 units) to follow Q2 2027.
+|
+|**Title:** "Wynwood Grand EC from $1,783 psf; HDB plans 20,000 BTO flats" (63 chars — passes).
+|
+|**Files:** `latest.md` + `archive/2026-12-12.md` (6,121 bytes, identical). Published: post ID 936, slug `smartnest-news-2026-12-12`, status=future, scheduled 13:00 SGT 12 Dec 2026. Hero media ID 935.
+|
+|**Other items:** HDB 20,000 BTO flats in 2027 incl 7,400 2-room Flexi, 3,800 SWT (HDB 9 Dec); SkyTerrace @ Dawson 4-room $1.418M Queenstown record (99.co 9 Dec); Toa Payoh Bidadari 5-room $1.62M record + Palm Spring exec $1.355M (EdgeProp/Stacked 4 Dec); million-dollar HDB tally 2,014 YTD (HDB Insights 10 Dec); BT 2027 outlook — 30 projects, 16,800 homes, 2-4% price growth.
+|
+|## 2026-12-06 — Run notes|
 
 **Mode:** ROUTINE NOTE. Weekend edition — no major breaking story. Lead: EdgeProp weekly profit/loss roundup (The Esta S$3.7M resale, S$2.6M profit; Marina Collection S$2.15M loss). Does not fit any existing canonical (ID 443 two-speed, ID 490 million-dollar HDB, ID 283 en bloc, ID 371 NDR BTO) — single-transaction profit/loss data is a data-point story.
 
