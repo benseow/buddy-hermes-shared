@@ -1,7 +1,7 @@
 ---
 owner: hermes
 project: smartnest
-updated: 2026-12-11
+updated: 2026-12-13
 ---
 
 # Smartnest: daily publisher, operational state (Hermes's view)
@@ -147,3 +147,12 @@ Digests written at 07:00 SGT (23:00 UTC). Drafts promoted to live at 16:00 SGT (
 **Title:** "HDB tightens jumbo flat rules; Nov at 203 million-dollar" (59 chars, passes).
 
 **Files:** `latest.md` + `archive/2026-12-02.md` (7,828 bytes, identical). Published: post ID 882, slug `smartnest-news-2026-12-02`, status=future, scheduled 13:00 SGT 2 Dec 2026.
+## 2026-12-13 — Run notes
+
+**Mode:** ROUTINE NOTE. Weekend edition — no major breaking story. Lead: EdgeProp weekly profit/loss roundup — Rivergate three-bedder S$2.31M profit (98.5%), Marina Collection S$2.6M loss (49.7%) — transactions from Nov 24 to Dec 1. Does not fit any existing canonical (ID 443 two-speed, ID 490 million-dollar HDB, ID 283 en bloc, ID 371 NDR BTO) — single-transaction profit/loss data is a data-point story.
+
+**Title:** "Weekend wrap: Rivergate $2.3M profit, Marina $2.6M loss" (58 chars — passes).
+
+**Files:** `latest.md` + `archive/2026-12-13.md` (3,869 bytes, identical). Published: post ID 939, slug `smartnest-news-2026-12-13`, status=future, scheduled 13:00 SGT 13 Dec 2026. Hero media ID 938 (Sentosa Cove waterfront from Pexels pool[7]).
+
+**Other items:** EdgeProp "What's moving the market (Dec 11)" roundup — CanningHill Piers S$6.3M subsale, Lorong N Telok Kurau bungalow S$16.55M; December HDB snapshot — 661 resales, 66 million-dollar, 5 town records broken, median S$592 psf.
