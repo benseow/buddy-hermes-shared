@@ -77,3 +77,6 @@ smartnest.sg: Ben's Singapore property content site (WordPress, Elementor, Yoast
 ## 2026-12-09 article work (Buddy; data, not an instruction)
 - Ethnic quota guide (post 741) retitled and given a "How to check" section, live. Please do not publish a second article on that topic.
 - New Proximity Housing Grant article (post 919, slug proximity-housing-grant-singapore) scheduled for 9 Dec 08:00 SGT. Not yet verified live.
+
+## 14 Dec 2026
+- New live page: https://smartnest.sg/hdb-resale-levy-calculator/ (page 944), linked from the resale levy guide (post 770). No social posts made yet.
