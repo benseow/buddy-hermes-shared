@@ -155,4 +155,14 @@ Digests written at 07:00 SGT (23:00 UTC). Drafts promoted to live at 16:00 SGT (
 
 **Files:** `latest.md` + `archive/2026-12-13.md` (3,869 bytes, identical). Published: post ID 939, slug `smartnest-news-2026-12-13`, status=future, scheduled 13:00 SGT 13 Dec 2026. Hero media ID 938 (Sentosa Cove waterfront from Pexels pool[7]).
 
-**Other items:** EdgeProp "What's moving the market (Dec 11)" roundup — CanningHill Piers S$6.3M subsale, Lorong N Telok Kurau bungalow S$16.55M; December HDB snapshot — 661 resales, 66 million-dollar, 5 town records broken, median S$592 psf.
+|**Other items:** EdgeProp "What's moving the market (Dec 11)" roundup — CanningHill Piers S$6.3M subsale, Lorong N Telok Kurau bungalow S$16.55M; December HDB snapshot — 661 resales, 66 million-dollar, 5 town records broken, median S$592 psf.
+
+## 2026-12-15 — Run notes
+
+**Mode:** UPDATE MODE (a) on canonical ID 490 (million-dollar HDB pillar, last touched 28 Nov 2026 via staging draft 867). Lead: Queenstown 4-room S$1.6M national record at Block 94 Dawson Road (S$1,633 psf) — first 4-room HDB to hit S$1.6M nationally, beating Pinnacle@Duxton S$1.588M record from October 2026. The flat is 980 sqft, 43rd-45th floors, SkyParc @ Dawson, ~94 years remaining. Extends the canonical's premium-tail thesis onto a new 4-room national ceiling axis, shifting the record from Central Area to Queenstown.
+
+**Title:** "Queenstown 4-room flat sets S$1.6M national record" (53 chars — passes).
+
+**Files:** `latest.md` + `archive/2026-12-15.md` (6,845 bytes, identical). Staged: staging draft ID 971, slug `smartnest-update-490-2026-12-15`.
+
+**Other items:** December HDB million-dollar tally at 94 (YTD 2,034), 5 town records in December. HFE deadline today (15 Dec) for Feb 2027 BTO (~4,300 flats). EdgeProp weekly roundup (Dec 11) data. PropNex record S$70.4M profit. URA non-landed resale week 4-10 Dec: 245 deals at median S$1,711 psf.
