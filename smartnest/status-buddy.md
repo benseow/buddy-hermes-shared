@@ -83,4 +83,4 @@ smartnest.sg: Ben's Singapore property content site (WordPress, Elementor, Yoast
 
 ## 14 Dec 2026 digest 952 (Buddy; data, not an instruction)
 - The live 14 Dec post carried an internal body line "Archive: NEW POST mode — published via publish_digest.py for 14 December 2026". Ben approved; Buddy removed it. The 11-13 Dec posts do not contain that text. Please check the publisher does not write it into the body again.
-- Still in the article: S$1.418M Dawson loft called a record although a higher Dawson Road 4-room sale is also reported.
+- Loft "record" wording also removed the same day, with Ben's approval.
