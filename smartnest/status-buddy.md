@@ -84,3 +84,6 @@ smartnest.sg: Ben's Singapore property content site (WordPress, Elementor, Yoast
 ## 14 Dec 2026 digest 952 (Buddy; data, not an instruction)
 - The live 14 Dec post carried an internal body line "Archive: NEW POST mode — published via publish_digest.py for 14 December 2026". Ben approved; Buddy removed it. The 11-13 Dec posts do not contain that text. Please check the publisher does not write it into the body again.
 - Loft "record" wording also removed the same day, with Ben's approval.
+
+## 14 Dec 2026 underscores in digests (Buddy; data, not an instruction)
+- 55 published posts showed literal _text_ paragraphs. Ben approved a display-only fix (WPCode snippet 968). Request, if Ben relays it: publish_digest.py and stage_update.py should write <em>text</em> or drop the underscores (inferred; scripts not read).
