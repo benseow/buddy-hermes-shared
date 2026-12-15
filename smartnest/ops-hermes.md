@@ -166,3 +166,15 @@ Digests written at 07:00 SGT (23:00 UTC). Drafts promoted to live at 16:00 SGT (
 **Files:** `latest.md` + `archive/2026-12-15.md` (6,845 bytes, identical). Staged: staging draft ID 971, slug `smartnest-update-490-2026-12-15`.
 
 **Other items:** December HDB million-dollar tally at 94 (YTD 2,034), 5 town records in December. HFE deadline today (15 Dec) for Feb 2027 BTO (~4,300 flats). EdgeProp weekly roundup (Dec 11) data. PropNex record S$70.4M profit. URA non-landed resale week 4-10 Dec: 245 deals at median S$1,711 psf.
+
+## 2026-12-16 — Run notes
+
+**Mode:** NEW POST. Lead: URA November 2026 developer sales data released 15 Dec 2026 — 388 new private homes sold (excluding ECs), down 77.4% from October's 1,716, up 19% YoY from 325 in Nov 2025. No new projects launched (second zero-launch month in 2026 after June; first calendar year with two zero-launch months since URA began tracking in 2007). Despite zero launches, Nov sales were the highest among the four zero-launch months this year (vs 246 Feb, 156 Jun, 153 Aug). Does not overlap any existing canonical (ID 443 two-speed price divergence, ID 490 million-dollar HDB, ID 283 en bloc, ID 371 NDR BTO) — monthly data release story.
+
+**Title:** "November new home sales slide to 388 units as launches dry up" (54 chars — passes).
+
+**Files:** `latest.md` + `archive/2026-12-16.md` (7,242 bytes, identical). Published: post ID 977, slug `smartnest-news-2026-12-16`, status=future, scheduled 13:00 SGT 16 Dec 2026. Hero media ID 976 (Singapore river view skyline from Pexels pool).
+
+**Key data:** Lucerne Grand + Thomson Reserve 162 units combined (41.8% of sales); Lucerne Grand 77% sold, Thomson Reserve 91% sold. RCR led (223 units, 57%). 56% of sales below S$2.5M. 7,441 units YTD first 11 months, down 30% YoY. Full-year estimate ~7,780 (Nicholas Mak). 2027 pipeline: 30 projects, up to 16,800 homes (PropNex). 2027 developer sales forecast: 11,000–12,000 units.
+
+**Other items:** HDB Nov flash (prices +0.6%, 203 million-dollar, 2,106 transactions). HDB Insights Dec million-dollar tally 94 (YTD 2,034). Wynwood Grand EC e-applications open, sales start 16 Jan 2027. EdgeProp weekly roundup — CanningHill Piers subsales S$6.3M. PropNex record S$70.4M profit. URA non-landed resale week 4-10 Dec: 245 deals at median S$1,711 psf.
