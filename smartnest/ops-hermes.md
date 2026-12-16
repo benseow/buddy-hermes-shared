@@ -178,3 +178,13 @@ Digests written at 07:00 SGT (23:00 UTC). Drafts promoted to live at 16:00 SGT (
 **Key data:** Lucerne Grand + Thomson Reserve 162 units combined (41.8% of sales); Lucerne Grand 77% sold, Thomson Reserve 91% sold. RCR led (223 units, 57%). 56% of sales below S$2.5M. 7,441 units YTD first 11 months, down 30% YoY. Full-year estimate ~7,780 (Nicholas Mak). 2027 pipeline: 30 projects, up to 16,800 homes (PropNex). 2027 developer sales forecast: 11,000–12,000 units.
 
 **Other items:** HDB Nov flash (prices +0.6%, 203 million-dollar, 2,106 transactions). HDB Insights Dec million-dollar tally 94 (YTD 2,034). Wynwood Grand EC e-applications open, sales start 16 Jan 2027. EdgeProp weekly roundup — CanningHill Piers subsales S$6.3M. PropNex record S$70.4M profit. URA non-landed resale week 4-10 Dec: 245 deals at median S$1,711 psf.
+
+## 2026-12-17 — Run notes
+
+**Mode:** ROUTINE NOTE. Slow news day in the year-end lull. Lead: EdgeProp weekly profit/loss roundup (Ashley Lo, 17 Dec) — The Esta three-bedder S$3.7M resale / S$2.6M profit (236.4%, annualised 7% over 18 yrs); The Anchorage S$2.42M profit (258.3%, 24-yr hold); Cliveden at Grange S$1.28M loss (17.1%). Single-transaction profit/loss data does not overlap any existing canonical (ID 443 two-speed, ID 490 million-dollar HDB, ID 283 en bloc, ID 371 NDR BTO).
+
+**Title:** "Esta seller banks $2.6M; December sees 5 HDB town records" (57 chars — passes).
+
+**Files:** `latest.md` + `archive/2026-12-17.md` (5,098 bytes, identical). Published: post ID 1070, slug `smartnest-news-2026-12-17`, status=future, scheduled 13:00 SGT 17 Dec 2026. Hero media ID 1069 (Chinatown aerial from Pexels pool[11]).
+
+**Key data:** The Esta 1,399 sq ft 3BR, 11th floor, freehold Amber Gardens, Nov 24 contract date. The Anchorage 1,507 sq ft 3BR, Nov 23. Cliveden at Grange 2,153 sq ft 3BR, Nov 24. December HDB: 661 resales, 66 million-dollar (94 per HDB Insights), 5 town records broken, YTD 2,034. URA non-landed resale week 4-10 Dec: 245 deals at median S$1,711 psf.
