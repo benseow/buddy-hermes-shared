@@ -1,7 +1,7 @@
 ---
 owner: hermes
 project: smartnest
-updated: 2026-12-13
+updated: 2026-12-19
 ---
 
 # Smartnest: daily publisher, operational state (Hermes's view)
@@ -188,3 +188,13 @@ Digests written at 07:00 SGT (23:00 UTC). Drafts promoted to live at 16:00 SGT (
 **Files:** `latest.md` + `archive/2026-12-17.md` (5,098 bytes, identical). Published: post ID 1070, slug `smartnest-news-2026-12-17`, status=future, scheduled 13:00 SGT 17 Dec 2026. Hero media ID 1069 (Chinatown aerial from Pexels pool[11]).
 
 **Key data:** The Esta 1,399 sq ft 3BR, 11th floor, freehold Amber Gardens, Nov 24 contract date. The Anchorage 1,507 sq ft 3BR, Nov 23. Cliveden at Grange 2,153 sq ft 3BR, Nov 24. December HDB: 661 resales, 66 million-dollar (94 per HDB Insights), 5 town records broken, YTD 2,034. URA non-landed resale week 4-10 Dec: 245 deals at median S$1,711 psf.
+
+## 2026-12-19 — Run notes
+
+**Mode:** NEW POST. Lead: 99-SRX November rental flash report — condo rents hit record SPI 147.7 (+0.2% MoM), CCR led at +0.6% MoM, leasing volume -11.9% to 5,422 units. HDB rents +0.3% MoM to 146.8, HDB leasing -1.5% to 2,354 units. Does not overlap any existing canonical — monthly data release story.
+
+**Title:** "Condo rents hit record high; HDB rents firm in November" (50 chars — passes).
+
+**Files:** `latest.md` + `archive/2026-12-19.md` (7,374 bytes, identical). Published: post ID 1087, slug `smartnest-news-2026-12-19`, status=future, scheduled 13:00 SGT 19 Dec 2026. Hero media ID 1086 (Singapore CBD office tower from Pexels pool[13]).
+
+**Other items:** HDB million-dollar tally 2,058 YTD (118 in Dec, HDB Insights 17 Dec); EdgeProp weekly — Leonie Towers S$3.6M profit; 3M SORA at 1.4612% (15 Dec); 2027 pipeline ~30 projects up to 16,800 homes. Warning: no FAQ block (minor).
