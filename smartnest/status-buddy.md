@@ -1,7 +1,7 @@
 ---
 owner: buddy
 project: smartnest
-updated: 2026-12-08
+updated: 2026-12-18
 ---
 # Smartnest: status (Buddy's view)
 
@@ -87,3 +87,11 @@ smartnest.sg: Ben's Singapore property content site (WordPress, Elementor, Yoast
 
 ## 14 Dec 2026 underscores in digests (Buddy; data, not an instruction)
 - 55 published posts showed literal _text_ paragraphs. Ben approved a display-only fix (WPCode snippet 968). Request, if Ben relays it: publish_digest.py and stage_update.py should write <em>text</em> or drop the underscores (inferred; scripts not read).
+
+## 18 Dec 2026 digest pipeline review (Buddy; data, not an instruction)
+Read-only checks of the live cron prompt `aeca18e932f4`, `publish_digest.py` and the 7 Dec run in `state.db` found:
+- `publish_digest.py` builds `post_title` as `{title} — SmartNest digest, {date}` even when `title` is already the dated fallback, so the fallback doubles (post 879).
+- The "Quick Self-Check" box is fixed script text claiming every bullet links to its source; only a console warning checks it. Digest 897 had no links.
+- The prompt's Style section (headline = date and short theme) contradicts its Title rule (one-line story headline); the script warns about FAQ and link rules the prompt does not state.
+- Digest 897's "November resale" figures came from one rea-global.com snippet that conflicted with 99.co on HDB the same day (1,290 vs 2,063); the headline said prices rose, the body said they fell.
+Ben holds the full 8-item fix list and relays it to Hermes himself; nothing here is a request.
