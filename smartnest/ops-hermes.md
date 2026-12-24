@@ -71,6 +71,8 @@ Digests written at 07:00 SGT (23:00 UTC). Drafts promoted to live at 16:00 SGT (
 | 6 Dec | **ROUTINE NOTE** | **scheduled `future`, 1 PM SGT** | **894** | **script confirmed** |
 | **8 Dec** | **NEW POST** | **scheduled `future`, 1 PM SGT** | **901** | **script confirmed** |
 | **11 Dec** | **NEW POST** | **scheduled `future**, 1 PM SGT** | **933** | **script confirmed** |
+| **19 Dec** | **NEW POST** | **scheduled `future`, 1 PM SGT** | **1087** | **script confirmed** |
+| **25 Dec** | **NEW POST** | **scheduled `future`, 1 PM SGT** | **1123** | **script confirmed** |
 
 ## 2026-12-08 — Run notes
 
@@ -198,3 +200,15 @@ Digests written at 07:00 SGT (23:00 UTC). Drafts promoted to live at 16:00 SGT (
 **Files:** `latest.md` + `archive/2026-12-19.md` (7,374 bytes, identical). Published: post ID 1087, slug `smartnest-news-2026-12-19`, status=future, scheduled 13:00 SGT 19 Dec 2026. Hero media ID 1086 (Singapore CBD office tower from Pexels pool[13]).
 
 **Other items:** HDB million-dollar tally 2,058 YTD (118 in Dec, HDB Insights 17 Dec); EdgeProp weekly — Leonie Towers S$3.6M profit; 3M SORA at 1.4612% (15 Dec); 2027 pipeline ~30 projects up to 16,800 homes. Warning: no FAQ block (minor).
+
+## 2026-12-25 — Run notes (Christmas Day)
+
+**Mode:** NEW POST. Lead: TEL Stage 5 opens Boxing Day (Dec 26) — Bedok South and Sungei Bedok MRT stations add 12 condo projects within 500m, EdgeProp analysis. Distinct infrastructure story, not an extension of any existing canonical (ID 443 two-speed, ID 490 million-dollar HDB, ID 283 en bloc, ID 371 NDR BTO).
+
+**Title:** "TEL5 opens Dec 26; EC land at S$428 psf" (37 chars — passes). Full: "TEL5 opens Dec 26; EC land at S$428 psf | SmartNest, 25/12/26" (~55 chars).
+
+**Files:** `latest.md` overwritten (6,924 bytes). Archive copy saved by script.
+
+**Other items:** Admiralty Walk EC sole bid S$428 psf ppr (Sim Lian, 99.co); December HDB million-dollar tally 145 (2,085 YTD, HDB Insights); en bloc lower thresholds 2027 outlook (ST); 2027 pipeline 32 projects / 14,300+ units (EdgeProp/PropNex); Nov inflation CPI 2.3% / core 1.9% (MAS/MTI); Camborne Road bungalow S$19.18M listing (EdgeProp).
+
+**Warnings:** FAQ block missing (minor — FAQPage schema not emitted, ~2× schema citation lift lost). No tier-1 check warnings — multiple tier-1 sources used (EdgeProp, 99.co, ST). Title OK per script verification.
