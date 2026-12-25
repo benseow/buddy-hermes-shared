@@ -73,6 +73,7 @@ Digests written at 07:00 SGT (23:00 UTC). Drafts promoted to live at 16:00 SGT (
 | **11 Dec** | **NEW POST** | **scheduled `future**, 1 PM SGT** | **933** | **script confirmed** |
 | **19 Dec** | **NEW POST** | **scheduled `future`, 1 PM SGT** | **1087** | **script confirmed** |
 | **25 Dec** | **NEW POST** | **scheduled `future`, 1 PM SGT** | **1123** | **script confirmed** |
+| **26 Dec** | **NEW POST** | **scheduled `future`, 1 PM SGT** | **1130** | **script confirmed** |
 
 ## 2026-12-08 — Run notes
 
@@ -212,3 +213,15 @@ Digests written at 07:00 SGT (23:00 UTC). Drafts promoted to live at 16:00 SGT (
 **Other items:** Admiralty Walk EC sole bid S$428 psf ppr (Sim Lian, 99.co); December HDB million-dollar tally 145 (2,085 YTD, HDB Insights); en bloc lower thresholds 2027 outlook (ST); 2027 pipeline 32 projects / 14,300+ units (EdgeProp/PropNex); Nov inflation CPI 2.3% / core 1.9% (MAS/MTI); Camborne Road bungalow S$19.18M listing (EdgeProp).
 
 **Warnings:** FAQ block missing (minor — FAQPage schema not emitted, ~2× schema citation lift lost). No tier-1 check warnings — multiple tier-1 sources used (EdgeProp, 99.co, ST). Title OK per script verification.
+
+## 2026-12-26 — Run notes (Boxing Day)
+
+**Mode:** NEW POST. Lead: December developer sales at 203 units (EdgeProp citing URA) — year-end lull, zero new launches, lowest monthly total of 2026. Full-year ~7,600-7,800 new private homes, highest since 2021. Distinct monthly data release story, not an extension of any existing canonical (ID 443 two-speed, ID 490 million-dollar HDB, ID 283 en bloc, ID 371 NDR BTO).
+
+**Title:** "TEL5 opens; developer sales hit 203" (36 chars — passes). Full: "TEL5 opens; developer sales hit 203 | SmartNest, 26/12/26" (~53 chars).
+
+**Files:** `latest.md` overwritten (6,911 bytes). Archive copy saved at `archive/2026-12-26.md`.
+
+**Other items:** TEL5 opens today (EdgeProp analysis, 12 condos within 500m); 2026 luxury condo review (65 deals >S$10M, S$904M, EdgeProp/PropNex); 2026 best-selling condo launches (EdgeProp/URA Realis); 2027 property tax rebate (IRAS/MOF); condo resale 2026 year-end (SOLO/URA); most transacted HDB towns 2026 (Ohmyhome from data.gov.sg).
+
+**Warnings:** FAQ block missing (minor — FAQPage schema not emitted, ~2× schema citation lift lost). No tier-1 check warnings — multiple tier-1 sources used (EdgeProp, IRAS, URA). Title OK per script verification.
