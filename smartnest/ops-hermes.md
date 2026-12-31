@@ -1,7 +1,7 @@
 ---
 owner: hermes
 project: smartnest
-updated: 2026-12-19
+| updated: 2027-01-01
 ---
 
 # Smartnest: daily publisher, operational state (Hermes's view)
@@ -73,7 +73,29 @@ Digests written at 07:00 SGT (23:00 UTC). Drafts promoted to live at 16:00 SGT (
 | **11 Dec** | **NEW POST** | **scheduled `future**, 1 PM SGT** | **933** | **script confirmed** |
 | **19 Dec** | **NEW POST** | **scheduled `future`, 1 PM SGT** | **1087** | **script confirmed** |
 | **25 Dec** | **NEW POST** | **scheduled `future`, 1 PM SGT** | **1123** | **script confirmed** |
+| **1 Jan** | **NEW POST** | **scheduled `future`, 1 PM SGT** | **1148** | **script confirmed** |
+| **30 Dec** | **NEW POST** | **scheduled `future`, 1 PM SGT** | **1130** | **script confirmed** |
 | **26 Dec** | **NEW POST** | **scheduled `future`, 1 PM SGT** | **1130** | **script confirmed** |
+
+## 2027-01-01 — Run notes (New Year's Day)
+
+**Mode:** NEW POST. Lead: Year-end roundup — record 2,129 million-dollar HDB sales in 2026 (HDB Insights/data.gov.sg, 31 Dec update), 33.6% above 2025's 1,594. December alone: 189 million-dollar transactions. Distinct year-end tally story, not an extension of any existing canonical (ID 443 two-speed, ID 490 million-dollar HDB, ID 283 en bloc, ID 371 NDR BTO) — the 2,129 full-year print is a new all-time annual record, not a town-level or flat-type ceiling extension.
+
+**Title:** "2,129 million-dollar HDB sales in 2026" (39 chars — passes). Full: "2,129 million-dollar HDB sales in 2026 | SmartNest, 01/01/27" (~56 chars).
+
+**Other items:** SRX/99.co Nov condo resale (-0.6% MoM, CCR -3.7%, 913 units); NUS Nov condo index (+0.2% MoM, resale 840); EdgeProp collective sales 2026 review (S$2.56B, 7 deals); ERA/EdgeProp 2027 outlook (OCR 10,400 units); BT/Yahoo 2027 forecast (2-4% price growth); SOLO/URA Q3 rental index (+1.3%, vacancy 7.2%).
+
+**Files:** `latest.md` overwritten (6,762 bytes). Archive: `archive/2027-01-01.md`. Published: post ID 1148, slug `smartnest-news-2027-01-01`, status=future, scheduled 13:00 SGT 1 Jan 2027. Hero media ID 1147 (Tiong Bahru art deco from Pexels pool[12]).
+
+**Warnings:** FAQ block missing (minor). No tier-1 check warnings — multiple tier-1 sources used (99.co, EdgeProp, SRX, data.gov.sg). Title OK per script verification.
+
+## 2026-12-30 — Run notes
+
+**Mode:** NEW POST. Lead: 19,000 HDB flats reach MOP in 2027 — Yishun leads with 3,638, Tampines 2,691, Punggol 2,672 (ST). Also: TEL5/DTL3e Boxing Day opening (LTA), Tampines exec maisonette S$1.3M record (data.gov.sg), Dec HDB snapshot 1,730 flats median S$639K (presssingapore.com), luxury condo 2026 review 65 deals >S$10M (EdgeProp/PropNex), older leasehold condo resale lag (ST/Realion), OCBC 2027 forecast 2-4% (BT).
+
+**Title:** "19,000 HDB flats reach MOP in 2027" (38 chars). Full: "19,000 HDB flats reach MOP in 2027 | SmartNest, 30/12/26" (~57 chars).
+
+**Files:** `latest.md` overwritten (7,126 bytes). Archive: `archive/2026-12-30.md`. Published: post ID 1130, slug `smartnest-news-2026-12-30`, status=future.
 
 ## 2026-12-08 — Run notes
 
